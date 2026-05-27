@@ -43,11 +43,9 @@ button:active{
   border: 1px black solid;
   border-radius: 25px;
 }
-.about img{
-  height: 250px;
-  width: 250px;
-  display:block;
-  margin: 10px auto;
+.about:hover{
+  background-color: grey;
+  transition: 0.3s;
 }
 .container{
   display: grid;
